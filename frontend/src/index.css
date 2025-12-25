@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+    --one: #7b614f;
+    --four: #ffffff;
+    --six: #a29992;
+    --seven: #f1f1f1;
+    --eight: #3e3d3c;
+}
